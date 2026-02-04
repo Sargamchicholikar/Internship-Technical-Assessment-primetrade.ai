@@ -1,0 +1,1 @@
+# Internship-Technical-Assessment-primetrade.ai
